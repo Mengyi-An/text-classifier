@@ -26,7 +26,6 @@ def main():
     y_val = val_set["label"]
     x_test = vectorizer.transform(test_set["text"])
     y_test = test_set["label"]
-    print(x_train.shape)
 
     model = LogisticRegression(max_iter=1000)
 
@@ -43,8 +42,6 @@ def main():
     classification_rep = classification_report(y_test, y_test_pred, target_names=classes)
     print("classification_report:")
     print(classification_rep)
-    
-    # return x_train, y_train, x_val, y_val, x_test, y_test
 
 if __name__ == "__main__":
     main()

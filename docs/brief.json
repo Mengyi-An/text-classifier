@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-23 13:33 UTC",
+  "generated_at": "2026-12-24 13:40 UTC",
   "threshold": 0.9,
-  "total": 194,
+  "total": 201,
   "groups": {
     "World": [
       {
-        "title": "Houthis and Yemen government trade blame after strike kills 17",
-        "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+        "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+        "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Tue, 22 Dec 2026 17:11:51 GMT",
+        "published": "Thu, 24 Dec 2026 12:46:02 GMT",
+        "class": "World",
+        "confidence": 0.9997
+      },
+      {
+        "title": "Peru landslide death toll jumps as rescue efforts continue",
+        "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Thu, 24 Dec 2026 13:07:54 GMT",
         "class": "World",
         "confidence": 0.9996
       },
       {
-        "title": "Iran blames US for deadly drone strike in Iraq",
-        "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Tue, 22 Dec 2026 12:47:13 GMT",
+        "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+        "link": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 02:00:38 GMT",
         "class": "World",
         "confidence": 0.9996
-      },
-      {
-        "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-        "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Wed, 23 Dec 2026 13:01:38 GMT",
-        "class": "World",
-        "confidence": 0.9995
       },
       {
         "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
@@ -37,6 +37,22 @@
         "confidence": 0.9995
       },
       {
+        "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+        "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Thu, 24 Dec 2026 13:27:00 GMT",
+        "class": "World",
+        "confidence": 0.9994
+      },
+      {
+        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+        "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Wed, 23 Dec 2026 16:02:19 GMT",
+        "class": "World",
+        "confidence": 0.9994
+      },
+      {
         "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
         "link": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
         "source": "The Guardian World",
@@ -45,12 +61,20 @@
         "confidence": 0.9994
       },
       {
-        "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-        "link": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-        "source": "The Guardian World",
-        "published": "Tue, 22 Dec 2026 13:27:25 GMT",
+        "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+        "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+        "source": "NPR News",
+        "published": "Thu, 24 Dec 2026 06:13:06 -0500",
         "class": "World",
-        "confidence": 0.9992
+        "confidence": 0.9993
+      },
+      {
+        "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Thu, 24 Dec 2026 04:06:39 GMT",
+        "class": "World",
+        "confidence": 0.9991
       },
       {
         "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
@@ -65,6 +89,14 @@
         "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
         "published": "Wed, 23 Dec 2026 08:04:26 GMT",
+        "class": "World",
+        "confidence": 0.9991
+      },
+      {
+        "title": "The complicated politics of Clint Eastwood",
+        "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Wed, 23 Dec 2026 22:56:45 GMT",
         "class": "World",
         "confidence": 0.9991
       },
@@ -85,36 +117,36 @@
         "confidence": 0.9986
       },
       {
-        "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-        "source": "NPR News",
-        "published": "Wed, 23 Dec 2026 01:11:14 -0500",
-        "class": "World",
-        "confidence": 0.9985
-      },
-      {
-        "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-        "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Tue, 22 Dec 2026 06:00:17 GMT",
-        "class": "World",
-        "confidence": 0.9984
-      },
-      {
         "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
         "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Wed, 23 Dec 2026 10:59:03 GMT",
+        "published": "Wed, 23 Dec 2026 15:26:37 GMT",
         "class": "World",
         "confidence": 0.9983
       },
       {
-        "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
-        "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+        "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+        "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
         "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 12:33:43 GMT",
+        "published": "Wed, 23 Dec 2026 13:35:13 GMT",
         "class": "World",
-        "confidence": 0.9981
+        "confidence": 0.998
+      },
+      {
+        "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+        "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 04:17:18 GMT",
+        "class": "World",
+        "confidence": 0.9979
+      },
+      {
+        "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+        "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+        "source": "The Guardian World",
+        "published": "Wed, 23 Dec 2026 20:55:41 GMT",
+        "class": "World",
+        "confidence": 0.9978
       },
       {
         "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
@@ -125,12 +157,28 @@
         "confidence": 0.9977
       },
       {
+        "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+        "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Wed, 23 Dec 2026 14:08:12 GMT",
+        "class": "World",
+        "confidence": 0.9973
+      },
+      {
         "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
         "link": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
         "source": "The Guardian World",
         "published": "Wed, 16 Dec 2026 12:00:39 GMT",
         "class": "World",
         "confidence": 0.9973
+      },
+      {
+        "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+        "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Wed, 23 Dec 2026 16:56:28 GMT",
+        "class": "World",
+        "confidence": 0.9965
       },
       {
         "title": "New Zealand mayor vows to stop drinking at events after threatening journalist",
@@ -141,36 +189,52 @@
         "confidence": 0.9959
       },
       {
-        "title": "Families to miss out on free Christmas holiday clubs",
-        "link": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Tue, 22 Dec 2026 06:16:27 GMT",
+        "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+        "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Thu, 24 Dec 2026 03:20:17 GMT",
         "class": "World",
         "confidence": 0.9956
       },
       {
-        "title": "What we know about Ukraine's new ballistic missile",
-        "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Tue, 22 Dec 2026 20:04:03 GMT",
-        "class": "World",
-        "confidence": 0.9949
-      },
-      {
-        "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-        "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+        "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
         "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 10:50:06 GMT",
+        "published": "Wed, 23 Dec 2026 22:46:32 GMT",
         "class": "World",
         "confidence": 0.994
       },
       {
-        "title": "Spain boycotts 2027 Eurovision song contest over Israel’s participation",
-        "link": "https://www.theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation",
-        "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 12:28:34 GMT",
+        "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+        "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+        "source": "NPR News",
+        "published": "Thu, 24 Dec 2026 05:00:00 -0500",
         "class": "World",
-        "confidence": 0.9917
+        "confidence": 0.9934
+      },
+      {
+        "title": "Nigel Farage to be given taxpayer-funded armed security",
+        "link": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 12:02:41 GMT",
+        "class": "World",
+        "confidence": 0.9933
+      },
+      {
+        "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+        "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Thu, 24 Dec 2026 12:22:55 GMT",
+        "class": "World",
+        "confidence": 0.9923
+      },
+      {
+        "title": "Six people arrested in Panama over deaths of two American women",
+        "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
+        "source": "The Guardian World",
+        "published": "Wed, 23 Dec 2026 18:40:47 GMT",
+        "class": "World",
+        "confidence": 0.9921
       },
       {
         "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
@@ -181,44 +245,20 @@
         "confidence": 0.9908
       },
       {
-        "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-        "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Tue, 22 Dec 2026 22:17:03 GMT",
-        "class": "World",
-        "confidence": 0.9886
-      },
-      {
-        "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
-        "link": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
-        "source": "BBC Sport",
-        "published": "Wed, 23 Dec 2026 00:52:55 GMT",
-        "class": "World",
-        "confidence": 0.9884
-      },
-      {
-        "title": "Real Madrid's Bellingham given freedom of Dudley",
-        "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 17:29:46 GMT",
-        "class": "World",
-        "confidence": 0.9877
-      },
-      {
-        "title": "India bans foreigners from joining anti-government protests",
-        "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Tue, 22 Dec 2026 07:46:08 GMT",
-        "class": "World",
-        "confidence": 0.9866
-      },
-      {
-        "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
-        "link": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+        "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+        "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
         "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 09:41:01 GMT",
+        "published": "Thu, 24 Dec 2026 12:13:31 GMT",
         "class": "World",
-        "confidence": 0.9862
+        "confidence": 0.9902
+      },
+      {
+        "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+        "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 10:10:38 GMT",
+        "class": "World",
+        "confidence": 0.9867
       },
       {
         "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
@@ -227,14 +267,6 @@
         "published": "Tue, 22 Dec 2026 18:01:51 GMT",
         "class": "World",
         "confidence": 0.9857
-      },
-      {
-        "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
-        "link": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
-        "source": "The Guardian World",
-        "published": "Tue, 15 Dec 2026 14:29:54 GMT",
-        "class": "World",
-        "confidence": 0.9817
       },
       {
         "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
@@ -247,26 +279,34 @@
       {
         "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
         "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
+        "source": "BBC Business",
         "published": "Wed, 23 Dec 2026 03:03:02 GMT",
         "class": "World",
         "confidence": 0.981
       },
       {
-        "title": "Ireland's Sharpe appeals for return of stolen medals",
-        "link": "https://www.bbc.co.uk/sport/cycling/articles/c60rr8pp7dj2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 20:42:34 GMT",
+        "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
+        "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 13:07:52 GMT",
         "class": "World",
-        "confidence": 0.9798
+        "confidence": 0.9796
       },
       {
-        "title": "Dozens killed in second deadly mudslide in Peru in a week",
-        "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+        "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+        "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Wed, 23 Dec 2026 10:18:51 GMT",
+        "published": "Wed, 23 Dec 2026 19:55:03 GMT",
         "class": "World",
-        "confidence": 0.9794
+        "confidence": 0.9784
+      },
+      {
+        "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+        "link": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+        "source": "The Guardian World",
+        "published": "Wed, 23 Dec 2026 16:12:28 GMT",
+        "class": "World",
+        "confidence": 0.969
       },
       {
         "title": "US homeland security orders Somali refugees to leave country or be deported",
@@ -277,36 +317,12 @@
         "confidence": 0.9685
       },
       {
-        "title": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm",
-        "link": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
-        "source": "NPR News",
-        "published": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "class": "World",
-        "confidence": 0.9613
-      },
-      {
-        "title": "Hundreds given free meals at Christmas event",
-        "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Mon, 21 Dec 2026 05:49:49 GMT",
-        "class": "World",
-        "confidence": 0.9596
-      },
-      {
         "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
         "link": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
         "source": "The Guardian World",
         "published": "Fri, 18 Dec 2026 05:33:27 GMT",
         "class": "World",
         "confidence": 0.9516
-      },
-      {
-        "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
-        "link": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
-        "source": "The Guardian World",
-        "published": "Tue, 22 Dec 2026 08:00:03 GMT",
-        "class": "World",
-        "confidence": 0.9507
       },
       {
         "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
@@ -317,14 +333,6 @@
         "confidence": 0.9492
       },
       {
-        "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-        "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-        "source": "The Guardian World",
-        "published": "Tue, 22 Dec 2026 15:00:06 GMT",
-        "class": "World",
-        "confidence": 0.949
-      },
-      {
         "title": "Festive 1p supermarket veg sale causes farmer fury",
         "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
@@ -333,20 +341,20 @@
         "confidence": 0.9478
       },
       {
-        "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-        "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Wed, 23 Dec 2026 00:24:28 GMT",
+        "title": "Labour MP hopes ‘justice will descend’ on thieves who stole his military service medals",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 10:10:41 GMT",
         "class": "World",
-        "confidence": 0.9452
+        "confidence": 0.9473
       },
       {
-        "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-        "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+        "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+        "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Wed, 23 Dec 2026 00:23:56 GMT",
+        "published": "Wed, 23 Dec 2026 23:00:52 GMT",
         "class": "World",
-        "confidence": 0.9379
+        "confidence": 0.9383
       },
       {
         "title": "Antonelli Origins",
@@ -371,22 +379,62 @@
         "published": "Wed, 23 Dec 2026 11:55:29 GMT",
         "class": "World",
         "confidence": 0.9185
+      },
+      {
+        "title": "How 'the Beyonce of Somalia' was targeted by a terror group",
+        "link": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 08:40:13 GMT",
+        "class": "World",
+        "confidence": 0.9181
+      },
+      {
+        "title": "The doctor taking on India's healthcare giants to save children",
+        "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Wed, 23 Dec 2026 22:54:43 GMT",
+        "class": "World",
+        "confidence": 0.9072
       }
     ],
     "Sports": [
       {
-        "title": "Kerr to rejoin Chelsea - just six months after leaving",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+        "title": "Tribe doubtful for Test after missing training",
+        "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 19:28:20 GMT",
+        "published": "Thu, 24 Dec 2026 13:26:21 GMT",
         "class": "Sports",
         "confidence": 0.9999
       },
       {
-        "title": "Man Utd consider move for England striker Toney",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+        "title": "Barry to remain with England as Ipswich move off",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 19:46:42 GMT",
+        "published": "Thu, 24 Dec 2026 12:59:24 GMT",
+        "class": "Sports",
+        "confidence": 0.9999
+      },
+      {
+        "title": "Man Utd push for January Nunez deal - Thursday's gossip",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Wed, 23 Dec 2026 21:39:20 GMT",
+        "class": "Sports",
+        "confidence": 0.9999
+      },
+      {
+        "title": "Van Gerwen through but seeds tumble at Ally Pally",
+        "link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Wed, 23 Dec 2026 21:57:25 GMT",
+        "class": "Sports",
+        "confidence": 0.9999
+      },
+      {
+        "title": "Woods to use career money exemption to play on 2027 Tour",
+        "link": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Wed, 23 Dec 2026 21:25:13 GMT",
         "class": "Sports",
         "confidence": 0.9998
       },
@@ -395,14 +443,6 @@
         "link": "https://www.bbc.co.uk/sport/american-football/videos/crx22x1pkp9jo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
         "published": "Mon, 21 Dec 2026 11:29:28 GMT",
-        "class": "Sports",
-        "confidence": 0.9998
-      },
-      {
-        "title": "With Smith set to return, what are England's options?",
-        "link": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 10:52:44 GMT",
         "class": "Sports",
         "confidence": 0.9998
       },
@@ -431,10 +471,18 @@
         "confidence": 0.9998
       },
       {
-        "title": "Brook to come out of retirement to face Eubank in Manchester",
-        "link": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
+        "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 18:46:10 GMT",
+        "published": "Thu, 24 Dec 2026 07:57:18 GMT",
+        "class": "Sports",
+        "confidence": 0.9997
+      },
+      {
+        "title": "West Brom 'great escape' hero Hoult dies aged 54",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Wed, 23 Dec 2026 21:14:42 GMT",
         "class": "Sports",
         "confidence": 0.9997
       },
@@ -455,28 +503,28 @@
         "confidence": 0.9997
       },
       {
+        "title": "Wales flanker Botham signs new Cardiff contract",
+        "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c64gglgvpnm3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 12:30:11 GMT",
+        "class": "Sports",
+        "confidence": 0.9997
+      },
+      {
+        "title": "Name every team who has played in the Premier League",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c80jgdvdpnvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Mon, 02 Mar 2026 08:12:04 GMT",
+        "class": "Sports",
+        "confidence": 0.9996
+      },
+      {
         "title": "Can you name Prem rugby's all-time top try-scorers?",
         "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm0qjqd24qzeo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
         "published": "Wed, 23 Dec 2026 12:10:10 GMT",
         "class": "Sports",
         "confidence": 0.9996
-      },
-      {
-        "title": "Anderson celebrates birthday with win over Smith",
-        "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 22:59:36 GMT",
-        "class": "Sports",
-        "confidence": 0.9995
-      },
-      {
-        "title": "Ipswich close to appointing England assistant Barry",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 20:19:51 GMT",
-        "class": "Sports",
-        "confidence": 0.9995
       },
       {
         "title": "Man Utd players need to acknowledge relegation battle - Rooney",
@@ -487,68 +535,36 @@
         "confidence": 0.9995
       },
       {
-        "title": "Carse reprimanded by regulator over Derby nightclub incident",
-        "link": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss",
+        "title": "What happened to former England international David Batty",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cp9jn090kv2o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Wed, 23 Dec 2026 12:01:37 GMT",
-        "class": "Sports",
-        "confidence": 0.9994
-      },
-      {
-        "title": "Maresca happy with Donnarumma despite mistakes",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "published": "Wed, 23 Dec 2026 13:06:21 GMT",
+        "published": "Wed, 15 Jul 2026 05:59:56 GMT",
         "class": "Sports",
         "confidence": 0.9993
       },
       {
-        "title": "'It could have been Wales' - Ireland's Beirne on unlikely rise",
-        "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yy50vz3gyo?at_medium=RSS&at_campaign=rss",
+        "title": "Robinson ranked world's best bowler - two years after nearly retiring",
+        "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Wed, 23 Dec 2026 11:49:23 GMT",
+        "published": "Wed, 23 Dec 2026 08:45:50 GMT",
         "class": "Sports",
         "confidence": 0.9993
       },
       {
-        "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
+        "title": "Saracens sign England and Lions prop Sinckler",
+        "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Wed, 23 Dec 2026 11:14:22 GMT",
+        "published": "Thu, 24 Dec 2026 13:17:18 GMT",
         "class": "Sports",
-        "confidence": 0.9993
+        "confidence": 0.9991
       },
       {
-        "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
-        "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
+        "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 07:53:04 GMT",
+        "published": "Thu, 24 Dec 2026 13:10:57 GMT",
         "class": "Sports",
-        "confidence": 0.9992
-      },
-      {
-        "title": "Freeman floating after GB basketball debut",
-        "link": "https://www.bbc.co.uk/sport/basketball/articles/c6q8lp18kly4o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "published": "Wed, 23 Dec 2026 06:16:18 GMT",
-        "class": "Sports",
-        "confidence": 0.9992
-      },
-      {
-        "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
-        "link": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "published": "Wed, 23 Dec 2026 11:26:55 GMT",
-        "class": "Sports",
-        "confidence": 0.999
-      },
-      {
-        "title": "Sunderland want Amad return - Wednesday's gossip",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 21:18:22 GMT",
-        "class": "Sports",
-        "confidence": 0.9988
+        "confidence": 0.9989
       },
       {
         "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
@@ -559,6 +575,30 @@
         "confidence": 0.9985
       },
       {
+        "title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
+        "link": "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 09:29:45 GMT",
+        "class": "Sports",
+        "confidence": 0.9983
+      },
+      {
+        "title": "'In the dark ages' - or is rugby finally letting stars shine?",
+        "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 11:18:37 GMT",
+        "class": "Sports",
+        "confidence": 0.9978
+      },
+      {
+        "title": "How many seeds have been knocked out at World Darts Championship?",
+        "link": "https://www.bbc.co.uk/sport/darts/articles/cwlyy2rq9djro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 09:29:12 GMT",
+        "class": "Sports",
+        "confidence": 0.9976
+      },
+      {
         "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
         "link": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
@@ -567,12 +607,20 @@
         "confidence": 0.9975
       },
       {
-        "title": "Bolton defender Taylor charged with rape",
-        "link": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss",
+        "title": "Norwich name Tomasson head coach in Clement's absence",
+        "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Wed, 23 Dec 2026 12:40:52 GMT",
+        "published": "Thu, 24 Dec 2026 12:00:35 GMT",
         "class": "Sports",
-        "confidence": 0.9965
+        "confidence": 0.9959
+      },
+      {
+        "title": "About the sheer hell of a race that thwarts even the greats",
+        "link": "https://www.bbc.co.uk/sport/cycling/articles/cx2vld6yl3no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Mon, 13 Apr 2026 10:25:03 GMT",
+        "class": "Sports",
+        "confidence": 0.9959
       },
       {
         "title": "Patriots beat Chiefs after dramatic late touchdown",
@@ -599,6 +647,14 @@
         "confidence": 0.9952
       },
       {
+        "title": "'Right place for me' - winger Gassama extends Rangers stay",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 10:04:16 GMT",
+        "class": "Sports",
+        "confidence": 0.9941
+      },
+      {
         "title": "How Joshua went from troubled pupil to master student",
         "link": "https://www.bbc.co.uk/sport/boxing/articles/crn80g5y5z4vo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
@@ -607,20 +663,36 @@
         "confidence": 0.9939
       },
       {
-        "title": "Robinson ranked best bowler in world - two years after nearly retiring",
-        "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
+        "title": "EFL preview: Boro going up? McClaren going down?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Wed, 23 Dec 2026 08:45:50 GMT",
+        "published": "Thu, 24 Dec 2026 08:26:09 GMT",
         "class": "Sports",
-        "confidence": 0.9921
+        "confidence": 0.9936
       },
       {
-        "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
+        "title": "Doumbe charges Paul at chaotic weigh-in",
+        "link": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 15:33:06 GMT",
+        "published": "Wed, 23 Dec 2026 17:53:47 GMT",
         "class": "Sports",
-        "confidence": 0.992
+        "confidence": 0.9936
+      },
+      {
+        "title": "Liverpool favour Fajardo as new technical director",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 12:01:03 GMT",
+        "class": "Sports",
+        "confidence": 0.991
+      },
+      {
+        "title": "How ME has had a devastating effect on an Olympic athlete",
+        "link": "https://www.bbc.co.uk/sport/athletics/articles/crd6dj26v4e4o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Fri, 16 Oct 2026 05:31:22 GMT",
+        "class": "Sports",
+        "confidence": 0.9904
       },
       {
         "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
@@ -639,6 +711,14 @@
         "confidence": 0.9897
       },
       {
+        "title": "Ex-UFC fighter Poirier says he has brain damage",
+        "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cw8ddm600evno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 08:13:28 GMT",
+        "class": "Sports",
+        "confidence": 0.9896
+      },
+      {
         "title": "Whatever happened to the diamond that went missing in F1 crash?",
         "link": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
@@ -647,28 +727,36 @@
         "confidence": 0.9878
       },
       {
-        "title": "The lost art of nicknames, and why Brazilians are dropping them",
-        "link": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&at_campaign=rss",
+        "title": "Only eight to go... Ronaldo nears historic landmark with cup final goal",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Wed, 23 Dec 2026 07:20:22 GMT",
+        "published": "Wed, 23 Dec 2026 19:20:34 GMT",
         "class": "Sports",
-        "confidence": 0.9857
+        "confidence": 0.9854
       },
       {
-        "title": "'What happened to us can happen today' - Man Utd's relegation warning",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+        "title": "Welsh sports quiz: 12 months, 12 questions, how many can you get?",
+        "link": "https://www.bbc.co.uk/sport/articles/cmgre828ggk4o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Wed, 23 Dec 2026 06:57:24 GMT",
+        "published": "Thu, 24 Dec 2026 07:41:55 GMT",
         "class": "Sports",
-        "confidence": 0.984
+        "confidence": 0.9828
       },
       {
-        "title": "How many Wimbledon champions do you know?",
-        "link": "https://www.bbc.co.uk/sport/tennis/articles/cx21gvgrykko?at_medium=RSS&at_campaign=rss",
+        "title": "Can you name every Sports Personality of the Year winner?",
+        "link": "https://www.bbc.co.uk/sport/articles/cgjn65n2977o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Sat, 11 Jul 2026 08:44:08 GMT",
+        "published": "Sun, 13 Dec 2026 18:18:19 GMT",
         "class": "Sports",
-        "confidence": 0.9838
+        "confidence": 0.9826
+      },
+      {
+        "title": "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
+        "link": "https://www.bbc.co.uk/sport/articles/cmdeen04w042o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 07:23:37 GMT",
+        "class": "Sports",
+        "confidence": 0.9799
       },
       {
         "title": "Santillan given record seven-year ban over doping offences",
@@ -695,38 +783,38 @@
         "confidence": 0.9631
       },
       {
-        "title": "NBA approves new Las Vegas franchise worth reported $13bn",
-        "link": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+        "title": "'Shark or seal?' - Sanderson on Sale's form turnaround",
+        "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c50mmzv7z930o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 23:50:17 GMT",
+        "published": "Wed, 23 Dec 2026 23:43:57 GMT",
         "class": "Sports",
-        "confidence": 0.9435
+        "confidence": 0.9551
       },
       {
-        "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-        "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-        "source": "The Guardian World",
-        "published": "Tue, 22 Dec 2026 15:57:53 GMT",
+        "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 06:20:16 GMT",
         "class": "Sports",
-        "confidence": 0.9239
+        "confidence": 0.9153
+      },
+      {
+        "title": "Quiz: Can you guess our EFL festive footballers XI?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 12:12:02 GMT",
+        "class": "Sports",
+        "confidence": 0.9089
       }
     ],
     "Business": [
       {
-        "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-        "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-        "source": "NPR News",
-        "published": "Wed, 23 Dec 2026 07:14:37 -0500",
+        "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+        "link": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 07:55:50 GMT",
         "class": "Business",
-        "confidence": 0.9979
-      },
-      {
-        "title": "Cost of living squeeze hitting foodbank donations",
-        "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Wed, 23 Dec 2026 06:09:08 GMT",
-        "class": "Business",
-        "confidence": 0.9954
+        "confidence": 0.9919
       },
       {
         "title": "Controversial park homes fee could be scrapped",
@@ -735,6 +823,14 @@
         "published": "Mon, 21 Dec 2026 05:59:06 GMT",
         "class": "Business",
         "confidence": 0.9913
+      },
+      {
+        "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+        "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Thu, 24 Dec 2026 11:59:46 GMT",
+        "class": "Business",
+        "confidence": 0.9906
       },
       {
         "title": "What's your total Christmas present spend?",
@@ -785,12 +881,12 @@
         "confidence": 0.9496
       },
       {
-        "title": "Share Energy set to increase electricity prices by 21%",
-        "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Tue, 22 Dec 2026 21:37:36 GMT",
+        "title": "They were promised student loan forgiveness. Then nothing happened",
+        "link": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 13:00:25 GMT",
         "class": "Business",
-        "confidence": 0.9489
+        "confidence": 0.9454
       },
       {
         "title": "South East Water shareholders exploring possible sale",
@@ -801,30 +897,38 @@
         "confidence": 0.9433
       },
       {
-        "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-        "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+        "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+        "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "published": "Fri, 18 Dec 2026 08:12:12 GMT",
+        "published": "Thu, 24 Dec 2026 07:51:44 GMT",
         "class": "Business",
-        "confidence": 0.9309
+        "confidence": 0.9328
+      },
+      {
+        "title": "Diesel falls below $5 a gallon for the first time in months",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+        "source": "NPR News",
+        "published": "Thu, 24 Dec 2026 03:43:50 -0500",
+        "class": "Business",
+        "confidence": 0.9087
       }
     ],
     "Sci/Tech": [
       {
-        "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-        "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "Wed, 23 Dec 2026 12:36:17 GMT",
+        "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+        "link": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 11:45:47 GMT",
         "class": "Sci/Tech",
-        "confidence": 0.9995
+        "confidence": 0.9996
       },
       {
-        "title": "Chinese spies thought to have targeted US news site reporting on national security",
-        "link": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
-        "source": "The Guardian World",
-        "published": "Tue, 22 Dec 2026 13:13:07 GMT",
+        "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+        "source": "NPR News",
+        "published": "Thu, 24 Dec 2026 05:01:00 -0500",
         "class": "Sci/Tech",
-        "confidence": 0.9993
+        "confidence": 0.9991
       },
       {
         "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -833,6 +937,14 @@
         "published": "Mon, 21 Dec 2026 22:46:57 GMT",
         "class": "Sci/Tech",
         "confidence": 0.9989
+      },
+      {
+        "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+        "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Wed, 23 Dec 2026 12:36:17 GMT",
+        "class": "Sci/Tech",
+        "confidence": 0.9988
       },
       {
         "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
@@ -851,6 +963,14 @@
         "confidence": 0.9984
       },
       {
+        "title": "It should be easier for women to have more babies, says minister – UK politics live",
+        "link": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 12:50:50 GMT",
+        "class": "Sci/Tech",
+        "confidence": 0.9981
+      },
+      {
         "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
         "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Technology",
@@ -859,12 +979,20 @@
         "confidence": 0.9979
       },
       {
-        "title": "Mistletoe claims world record for largest genome ever assembled",
-        "link": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+        "title": "‘A weird lost format’: inside the UK’s last dedicated cassette shop",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop",
         "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 13:20:10 GMT",
+        "published": "Thu, 24 Dec 2026 13:00:24 GMT",
         "class": "Sci/Tech",
-        "confidence": 0.9978
+        "confidence": 0.9977
+      },
+      {
+        "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+        "source": "NPR News",
+        "published": "Thu, 24 Dec 2026 05:00:00 -0500",
+        "class": "Sci/Tech",
+        "confidence": 0.9977
       },
       {
         "title": "Could hackers take control of your car?",
@@ -883,6 +1011,14 @@
         "confidence": 0.9966
       },
       {
+        "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 05:32:10 GMT",
+        "class": "Sci/Tech",
+        "confidence": 0.9965
+      },
+      {
         "title": "I asked an AI bot to make my phone calls. Here's what happened",
         "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
@@ -891,12 +1027,12 @@
         "confidence": 0.9963
       },
       {
-        "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-        "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+        "title": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
+        "link": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
         "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 12:48:31 GMT",
+        "published": "Thu, 24 Dec 2026 11:00:04 GMT",
         "class": "Sci/Tech",
-        "confidence": 0.9947
+        "confidence": 0.9961
       },
       {
         "title": "Why people see totally different social media comments",
@@ -907,6 +1043,22 @@
         "confidence": 0.9942
       },
       {
+        "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+        "link": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 06:59:34 GMT",
+        "class": "Sci/Tech",
+        "confidence": 0.9939
+      },
+      {
+        "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+        "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+        "source": "The Guardian World",
+        "published": "Wed, 23 Dec 2026 15:37:13 GMT",
+        "class": "Sci/Tech",
+        "confidence": 0.9923
+      },
+      {
         "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
         "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
@@ -915,20 +1067,12 @@
         "confidence": 0.9921
       },
       {
-        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-        "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-        "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 10:23:24 GMT",
+        "title": "Sale of Meta smart glasses banned in Netherlands",
+        "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Thu, 24 Dec 2026 12:32:00 GMT",
         "class": "Sci/Tech",
-        "confidence": 0.992
-      },
-      {
-        "title": "MacKenzie Scott gives $4.5m to Gullah Geechee organizations in South Carolina",
-        "link": "https://www.theguardian.com/news/2026/dec/23/mackenzie-scott-gullah-geechee-south-carolina",
-        "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 13:00:34 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.9898
+        "confidence": 0.991
       },
       {
         "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
@@ -939,30 +1083,6 @@
         "confidence": 0.9881
       },
       {
-        "title": "Family values: Trump sons’ business dealings in Democrats’ sights in 2027",
-        "link": "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
-        "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 13:00:32 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.9867
-      },
-      {
-        "title": "We have never seen this many cyber-attacks. This is why they're happening",
-        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Fri, 18 Dec 2026 16:25:48 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.9845
-      },
-      {
-        "title": "Why some cyclists run red lights - and what could stop them",
-        "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Fri, 18 Dec 2026 00:01:55 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.9834
-      },
-      {
         "title": "Why new US chip controls will be all but impossible to enforce",
         "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
@@ -971,28 +1091,12 @@
         "confidence": 0.9811
       },
       {
-        "title": "CDC releases a measles-response plan, but it's short on specifics",
-        "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-        "source": "NPR News",
-        "published": "Tue, 22 Dec 2026 12:51:18 -0500",
-        "class": "Sci/Tech",
-        "confidence": 0.9811
-      },
-      {
-        "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+        "title": "Trump administration to scrap rules around preventing methane emissions",
+        "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
         "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 04:42:33 GMT",
+        "published": "Thu, 24 Dec 2026 13:00:25 GMT",
         "class": "Sci/Tech",
-        "confidence": 0.9795
-      },
-      {
-        "title": "Storm Diane batters Spain with 20-metre waves",
-        "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-        "source": "The Guardian World",
-        "published": "Mon, 21 Dec 2026 09:28:17 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.9782
+        "confidence": 0.9805
       },
       {
         "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
@@ -1004,11 +1108,19 @@
       },
       {
         "title": "Tech Life",
-        "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+        "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
         "source": "BBC Technology",
         "published": "Tue, 22 Dec 2026 22:30:00 GMT",
         "class": "Sci/Tech",
         "confidence": 0.9757
+      },
+      {
+        "title": "Listen to NPR's favorite student podcasts from fourth graders",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
+        "source": "NPR News",
+        "published": "Thu, 24 Dec 2026 05:00:00 -0500",
+        "class": "Sci/Tech",
+        "confidence": 0.9745
       },
       {
         "title": "US passes bill to ban prediction market bets on death and war",
@@ -1035,44 +1147,28 @@
         "confidence": 0.9703
       },
       {
-        "title": "Women are becoming grandmothers later. What that means for families",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
-        "source": "NPR News",
-        "published": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "class": "Sci/Tech",
-        "confidence": 0.9671
-      },
-      {
-        "title": "Chile charges Anglo American executives over copper mine river spill",
-        "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-        "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 00:44:34 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.9583
-      },
-      {
-        "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
-        "source": "The Guardian World",
-        "published": "Tue, 22 Dec 2026 23:00:15 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.945
-      },
-      {
-        "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-        "source": "The Guardian World",
-        "published": "Tue, 22 Dec 2026 15:19:34 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.9442
-      },
-      {
-        "title": "SpaceX successfully catches booster after Starship rocket launch",
-        "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+        "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+        "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "published": "Mon, 21 Dec 2026 22:13:31 GMT",
+        "published": "Thu, 24 Dec 2026 12:52:12 GMT",
         "class": "Sci/Tech",
-        "confidence": 0.9417
+        "confidence": 0.9629
+      },
+      {
+        "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+        "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 06:00:54 GMT",
+        "class": "Sci/Tech",
+        "confidence": 0.9598
+      },
+      {
+        "title": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
+        "link": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 10:41:57 GMT",
+        "class": "Sci/Tech",
+        "confidence": 0.9424
       },
       {
         "title": "'They could end up being your boss': The risks and rewards of workplace romances",
@@ -1091,30 +1187,6 @@
         "confidence": 0.9339
       },
       {
-        "title": "A Richard Curtis rom-com played out in the animal kingdom",
-        "link": "https://www.bbc.co.uk/iplayer/episode/m0033h1s?at_mid=Sl7OrcAAEa&at_campaign=Love_Naturally&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033h1s&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Love_Naturally&at_bbc_team=BBC",
-        "source": "BBC Sport",
-        "published": "Fri, 27 Nov 2026 06:00:00 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.9334
-      },
-      {
-        "title": "SpaceX makes historic double catch of Starship rocket",
-        "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Tue, 22 Dec 2026 20:13:34 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.9105
-      },
-      {
-        "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-        "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Fri, 18 Dec 2026 10:28:56 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.9098
-      },
-      {
         "title": "Will the Nvidia scandal help rival chip makers?",
         "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
@@ -1125,36 +1197,12 @@
     ],
     "uncertain": [
       {
-        "title": "Amazon versus Walmart – the race for faster delivery",
-        "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Fri, 18 Dec 2026 00:02:50 GMT",
-        "class": "Business",
-        "confidence": 0.8989
-      },
-      {
-        "title": "The UFC fighter who also works as a paramedic",
-        "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno?at_medium=RSS&at_campaign=rss",
+        "title": "Will you beat our mega football nicknames quiz?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c4g4v4mm9r8o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 08:13:35 GMT",
+        "published": "Fri, 14 Aug 2026 07:00:44 GMT",
         "class": "Sports",
-        "confidence": 0.8974
-      },
-      {
-        "title": "Three Kentucky jail inmates pull children and grandmother out of burning home",
-        "link": "https://www.theguardian.com/us-news/2026/dec/23/kentucky-inmates-burning-house",
-        "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 11:00:31 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.8934
-      },
-      {
-        "title": "Can you name every club in the Premier League and EFL?",
-        "link": "https://www.bbc.co.uk/sport/football/articles/ckge70rellxo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "published": "Fri, 03 Apr 2026 07:25:41 GMT",
-        "class": "Sports",
-        "confidence": 0.8858
+        "confidence": 0.8981
       },
       {
         "title": "The friends who risked a house deposit on radio rights after sandpapergate",
@@ -1165,20 +1213,36 @@
         "confidence": 0.8843
       },
       {
-        "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
-        "link": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
-        "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 10:47:26 GMT",
-        "class": "World",
-        "confidence": 0.884
+        "title": "Why a teen with a viral running style is a sprint sensation",
+        "link": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Tue, 15 Dec 2026 06:32:28 GMT",
+        "class": "Sports",
+        "confidence": 0.8796
       },
       {
-        "title": "Test your knowledge on men's World Cup nations",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c3326d1g7p4o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "published": "Mon, 01 Jun 2026 05:59:02 GMT",
-        "class": "Sports",
-        "confidence": 0.8742
+        "title": "Foodbank welcomes Christmas vouchers to help families",
+        "link": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Thu, 24 Dec 2026 06:13:23 GMT",
+        "class": "Business",
+        "confidence": 0.8763
+      },
+      {
+        "title": "When the US banned Christmas",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 13:00:24 GMT",
+        "class": "Business",
+        "confidence": 0.8726
+      },
+      {
+        "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+        "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Wed, 23 Dec 2026 16:54:36 GMT",
+        "class": "Sci/Tech",
+        "confidence": 0.8717
       },
       {
         "title": "Aviation faces hotter, stormier skies – and passengers might have to accept more disruption",
@@ -1189,22 +1253,6 @@
         "confidence": 0.865
       },
       {
-        "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
-        "link": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
-        "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 13:19:24 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.8621
-      },
-      {
-        "title": "007 will return - James Bond game sequel revealed to be in the works",
-        "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "published": "Fri, 18 Dec 2026 18:08:57 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.8594
-      },
-      {
         "title": "China vows measures against US laws to restrict AI chip exports",
         "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Technology",
@@ -1213,28 +1261,28 @@
         "confidence": 0.8545
       },
       {
+        "title": "A Deaf Santa helps Deaf children feel like part of their families' Christmas traditions",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
+        "source": "NPR News",
+        "published": "Thu, 24 Dec 2026 04:47:37 -0500",
+        "class": "Sci/Tech",
+        "confidence": 0.8539
+      },
+      {
         "title": "Pet owners given more information on vet costs as reforms kick in",
         "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "published": "Wed, 23 Dec 2026 10:39:00 GMT",
+        "published": "Wed, 23 Dec 2026 15:14:00 GMT",
         "class": "Sci/Tech",
         "confidence": 0.8479
       },
       {
-        "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-        "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Tue, 22 Dec 2026 16:41:08 GMT",
-        "class": "Sports",
-        "confidence": 0.8459
-      },
-      {
-        "title": "Palmer's mansion burgled during Chelsea match",
-        "link": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "published": "Wed, 23 Dec 2026 10:14:32 GMT",
-        "class": "World",
-        "confidence": 0.8455
+        "title": "Morning news brief",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+        "source": "NPR News",
+        "published": "Thu, 24 Dec 2026 04:48:13 -0500",
+        "class": "Business",
+        "confidence": 0.845
       },
       {
         "title": "Athlete who lost hand saving friends in attack 'would do it again'",
@@ -1253,22 +1301,6 @@
         "confidence": 0.8314
       },
       {
-        "title": "BBQ was used to heat home, fire service says",
-        "link": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Sun, 20 Dec 2026 07:40:58 GMT",
-        "class": "Business",
-        "confidence": 0.8304
-      },
-      {
-        "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-        "link": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Tue, 22 Dec 2026 00:34:03 GMT",
-        "class": "World",
-        "confidence": 0.8222
-      },
-      {
         "title": "Iran bans sale of GTA 6 over violence and nudity",
         "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
@@ -1277,28 +1309,12 @@
         "confidence": 0.8207
       },
       {
-        "title": "Rude awakening: Austrian man fined €150 for loud alarm clock",
-        "link": "https://www.theguardian.com/world/2026/dec/23/austria-man-fined-waking-neighbours-loud-alarm-clock",
+        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+        "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
         "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 13:01:11 GMT",
-        "class": "World",
-        "confidence": 0.8189
-      },
-      {
-        "title": "Inside the fight to stop Ebola spreading in DR Congo",
-        "link": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Tue, 22 Dec 2026 07:35:32 GMT",
-        "class": "World",
-        "confidence": 0.8088
-      },
-      {
-        "title": "Morning news brief",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
-        "source": "NPR News",
-        "published": "Wed, 23 Dec 2026 04:42:10 -0500",
-        "class": "Business",
-        "confidence": 0.8078
+        "published": "Wed, 23 Dec 2026 17:14:53 GMT",
+        "class": "Sci/Tech",
+        "confidence": 0.8204
       },
       {
         "title": "Trump confirms deal to sell historic property near White House to his library foundation",
@@ -1307,14 +1323,6 @@
         "published": "Wed, 23 Dec 2026 10:54:54 GMT",
         "class": "World",
         "confidence": 0.8043
-      },
-      {
-        "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-        "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Tue, 22 Dec 2026 12:25:25 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.7978
       },
       {
         "title": "We're optimistic about the new Spanish government",
@@ -1349,20 +1357,12 @@
         "confidence": 0.7816
       },
       {
-        "title": "Home Bargains pays out nearly £60m to one of wealthiest families in Britain",
-        "link": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
-        "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 13:28:20 GMT",
+        "title": "Record numbers juggling two jobs, university says",
+        "link": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Thu, 24 Dec 2026 06:22:37 GMT",
         "class": "Business",
-        "confidence": 0.7785
-      },
-      {
-        "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-        "source": "NPR News",
-        "published": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "class": "Sci/Tech",
-        "confidence": 0.7718
+        "confidence": 0.778
       },
       {
         "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
@@ -1373,28 +1373,20 @@
         "confidence": 0.769
       },
       {
-        "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-        "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-        "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 11:00:31 GMT",
-        "class": "Business",
-        "confidence": 0.7667
+        "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+        "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+        "source": "NPR News",
+        "published": "Thu, 24 Dec 2026 06:30:18 -0500",
+        "class": "World",
+        "confidence": 0.7613
       },
       {
         "title": "Who am I? Plus today's other quizzes",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss",
+        "link": "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "published": "Wed, 23 Dec 2026 07:07:41 GMT",
+        "published": "Thu, 24 Dec 2026 06:22:07 GMT",
         "class": "Sports",
         "confidence": 0.7602
-      },
-      {
-        "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-        "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 06:42:29 GMT",
-        "class": "World",
-        "confidence": 0.7573
       },
       {
         "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
@@ -1405,12 +1397,12 @@
         "confidence": 0.7478
       },
       {
-        "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
-        "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "published": "Tue, 22 Dec 2026 17:44:23 GMT",
-        "class": "Sports",
-        "confidence": 0.7354
+        "title": "Storms, rain and hazardous surf expected for Christmas Day in south-east Australia",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 04:56:33 GMT",
+        "class": "World",
+        "confidence": 0.7397
       },
       {
         "title": "My hometown shows that high streets have to change or die",
@@ -1429,6 +1421,22 @@
         "confidence": 0.7221
       },
       {
+        "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+        "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Thu, 24 Dec 2026 11:15:33 GMT",
+        "class": "Business",
+        "confidence": 0.7174
+      },
+      {
+        "title": "Triumph, heartache & towels - Welsh football's year",
+        "link": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 07:40:37 GMT",
+        "class": "Sports",
+        "confidence": 0.712
+      },
+      {
         "title": "Why TV prices are beating inflation",
         "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
@@ -1437,12 +1445,20 @@
         "confidence": 0.7108
       },
       {
-        "title": "Hollywood mourns death of screen legend Clint Eastwood | First Thing",
-        "link": "https://www.theguardian.com/us-news/2026/dec/23/first-thing-hollywood-mourns-death-of-screen-legend-clint-eastwood",
+        "title": "Venezuelan man shot by ICE in Texas released from federal custody",
+        "link": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
         "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 12:25:40 GMT",
-        "class": "Sci/Tech",
-        "confidence": 0.7007
+        "published": "Thu, 24 Dec 2026 00:56:48 GMT",
+        "class": "World",
+        "confidence": 0.6834
+      },
+      {
+        "title": "About the fan who visited 2,000 grounds across 54 years",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqj920d1wndo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Tue, 07 Apr 2026 05:06:36 GMT",
+        "class": "Sports",
+        "confidence": 0.6742
       },
       {
         "title": "Why packaging is becoming collectable",
@@ -1453,6 +1469,14 @@
         "confidence": 0.6707
       },
       {
+        "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+        "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Thu, 24 Dec 2026 10:01:04 GMT",
+        "class": "Business",
+        "confidence": 0.6659
+      },
+      {
         "title": "'Dunesday' helps smash US box office record with $465m weekend",
         "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
@@ -1461,20 +1485,28 @@
         "confidence": 0.6549
       },
       {
-        "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
-        "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 02:50:06 GMT",
-        "class": "World",
-        "confidence": 0.6276
+        "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
+        "source": "NPR News",
+        "published": "Thu, 24 Dec 2026 05:00:00 -0500",
+        "class": "Sports",
+        "confidence": 0.6545
       },
       {
-        "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
-        "source": "NPR News",
-        "published": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "class": "Sci/Tech",
-        "confidence": 0.6224
+        "title": "Australian mainland set for first white Christmas in 20 years",
+        "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Thu, 24 Dec 2026 11:29:05 GMT",
+        "class": "World",
+        "confidence": 0.6417
+      },
+      {
+        "title": "Four big derbies in Irish Premiership on Boxing Day",
+        "link": "https://www.bbc.co.uk/sport/articles/cwkggn4emn4ko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 11:20:10 GMT",
+        "class": "World",
+        "confidence": 0.6399
       },
       {
         "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
@@ -1482,7 +1514,7 @@
         "source": "The Guardian World",
         "published": "Tue, 22 Dec 2026 05:00:56 GMT",
         "class": "World",
-        "confidence": 0.6217
+        "confidence": 0.6218
       },
       {
         "title": "'It used to be against my morals': The young defence entrepreneurs",
@@ -1493,28 +1525,12 @@
         "confidence": 0.6165
       },
       {
-        "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
-        "link": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
-        "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 12:38:02 GMT",
-        "class": "World",
-        "confidence": 0.5968
-      },
-      {
         "title": "How a football team rebuilt after 19 players died in plane crash",
         "link": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
         "published": "Sat, 28 Nov 2026 06:30:34 GMT",
         "class": "Sports",
         "confidence": 0.5956
-      },
-      {
-        "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-        "source": "NPR News",
-        "published": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "class": "World",
-        "confidence": 0.5868
       },
       {
         "title": "Why is there a shortage of 'wizard' elevator mechanics?",
@@ -1525,12 +1541,44 @@
         "confidence": 0.5834
       },
       {
-        "title": "‘We got sucked into the story’: the rural Sussex church confronting its colonial legacy",
-        "link": "https://www.theguardian.com/news/2026/dec/23/newtimber-sussex-church-confronting-colonial-legacy-enslaved-people-jamaica",
+        "title": "US and China agree to extend trade truce by six months",
+        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "Thu, 24 Dec 2026 04:50:47 GMT",
+        "class": "Sci/Tech",
+        "confidence": 0.5667
+      },
+      {
+        "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
         "source": "The Guardian World",
-        "published": "Wed, 23 Dec 2026 12:00:33 GMT",
+        "published": "Thu, 24 Dec 2026 06:17:25 GMT",
         "class": "World",
-        "confidence": 0.5655
+        "confidence": 0.562
+      },
+      {
+        "title": "Are female athletes being left behind in battle for brand power?",
+        "link": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 06:15:01 GMT",
+        "class": "Sports",
+        "confidence": 0.5511
+      },
+      {
+        "title": "Take on BBC Sport's Christmas crossword",
+        "link": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 24 Dec 2026 06:27:38 GMT",
+        "class": "Sports",
+        "confidence": 0.5501
+      },
+      {
+        "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+        "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+        "source": "The Guardian World",
+        "published": "Wed, 23 Dec 2026 14:22:17 GMT",
+        "class": "World",
+        "confidence": 0.5476
       },
       {
         "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -1541,20 +1589,28 @@
         "confidence": 0.5474
       },
       {
-        "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-        "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "published": "Tue, 22 Dec 2026 18:05:19 GMT",
+        "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
+        "source": "The Guardian World",
+        "published": "Thu, 24 Dec 2026 08:50:31 GMT",
         "class": "World",
-        "confidence": 0.5293
+        "confidence": 0.5379
       },
       {
-        "title": "Trump upended education in America. What can a new Congress do about it?",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-        "source": "NPR News",
-        "published": "Wed, 23 Dec 2026 05:00:00 -0500",
+        "title": "Almost four out of 10 pints are short measures",
+        "link": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Thu, 24 Dec 2026 06:25:07 GMT",
         "class": "Business",
-        "confidence": 0.5209
+        "confidence": 0.5201
+      },
+      {
+        "title": "Which supplements athletes take and why",
+        "link": "https://www.bbc.co.uk/sport/articles/cpd7pwx0233o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "published": "Thu, 20 Aug 2026 05:52:21 GMT",
+        "class": "Sci/Tech",
+        "confidence": 0.5182
       },
       {
         "title": "A resurgence for the soap that grows on trees",

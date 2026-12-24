@@ -30,24 +30,17 @@ split_seed = 42
 def split_dataset():
     """
     function: split dataset into train, val, test
-
-    the output of the raw_dataset: 
-    train: Dataset({
-            features: ['text', 'label'],
-            num_rows: 115000
-        })
-    test: Dataset({
-            features: ['text', 'label'],
-            num_rows: 5000
-        })
-    })
+    output:
+        train_set: 115000 rows, features ['text', 'label']
+        val_set:   5000 rows (taken from the original train split)
+        test_set:  7600 rows (the original test split)
     """
 
     # load the dataset from Hugging Face Hub, cache it in data_path
     raw_dataset = load_dataset(dataset_name, cache_dir=data_path)
     
     # Split the training set into train and validation sets
-    # split is a dictornary
+    # split is a dictionary
     split = raw_dataset["train"].train_test_split(
         test_size=val_size, seed=split_seed
     )
@@ -60,10 +53,10 @@ def split_dataset():
 
 def describe_split(name, dataset):
     """
-    function: use split() to split text
+    function: count the words per text (split on spaces) and the number of texts in each class
     output:
         words per text: mean 37.9, max 177
-        class: [0 1 2 3]
+        class: {'World': ..., 'Sports': ..., 'Business': ..., 'Sci/Tech': ...}
     """
     labels = dataset["label"]
     n_words = []
@@ -126,6 +119,9 @@ def tokenize_dataset(dataset, tokenizer):
 
 if __name__ == "__main__":
     train_set, val_set, test_set = split_dataset()
+    describe_split("training", train_set)
+    describe_split("validation", val_set)
+    describe_split("test", test_set)
 
     tokenizer = AutoTokenizer.from_pretrained(model_name)
     describe_tokens("training", train_set, tokenizer)

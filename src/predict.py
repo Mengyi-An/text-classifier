@@ -49,4 +49,11 @@ def predict(texts, model, tokenizer):
     return [{"class": classes[i], "confidence": round(p, 4)} for i, p in zip(indices.tolist(), confidences.tolist())]
 
 
+if __name__ == "__main__":
+    tokenizer = AutoTokenizer.from_pretrained(model_name)
+    model = load_model()
 
+    texts = ["Team wins the final", "Apple reports record profit"]
+    results = predict(texts, model, tokenizer)
+    for text, result in zip(texts, results):
+        print(f"{result['class']} ({result['confidence']:.4f})  {text}")

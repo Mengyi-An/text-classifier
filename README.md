@@ -41,7 +41,7 @@ src/
   plot.py          training curves
   predict.py       class + confidence for new texts
   threshold.py     choose the confidence threshold
-  fetch_rss.py     fetch RSS headlines
+  fetch_news.py    fetch RSS headlines
   daily_brief.py   classify today's news
   upload_model.py  upload the model to the Hugging Face Hub
   export_labels.py sample headlines for hand-labelling

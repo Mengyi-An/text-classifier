@@ -147,7 +147,7 @@ def train():
             torch.save(model.state_dict(), os.path.join(data_path, "model.pt"))
             print(f"Best model saved with val_acc {best_val_acc:.4f}")
 
-    model.load_state_dict(torch.load(os.path.join(data_path, "model.pt")))
+    model.load_state_dict(torch.load(os.path.join(data_path, "model.pt"), map_location=device, weights_only=True))
     test_loss, test_acc = run_epoch(model, test_loader, device, train=False)
     print(f"test_loss {test_loss:.4f}, test_acc {test_acc:.4f}")
 

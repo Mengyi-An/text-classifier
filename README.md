@@ -60,6 +60,7 @@ python -m src.baseline
 python -m src.train          # -> data/model.pt
 python -m src.plot           # -> figures/
 python -m src.threshold      # -> figures/confidence_threshold.png
+python -m src.predict        # classify two example headlines
 python -m src.daily_brief    # -> docs/brief.json
 python -m src.evaluate_rss   # accuracy on real news
 
